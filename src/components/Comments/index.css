@@ -1,0 +1,124 @@
+.app-container {
+  background-color: #dee0e3;
+  min-height: 100vh;
+  background-size: cover;
+  padding: 15px;
+}
+.comments-section-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 3px solid #cbd2d9;
+  padding-bottom: 25px;
+}
+.heading {
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 45px;
+  font-weight: 600;
+}
+
+.comments-image {
+  width: 280px;
+  height: 220px;
+  align-self: center;
+  margin-bottom: 20px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.description {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+}
+.search-input {
+  width: 350px;
+  height: 40px;
+  padding: 6px 12px 6px 12px;
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 400;
+  border: 2px solid #cbd2d9;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.comments-area {
+  width: 350px;
+  padding: 8px 12px 8px 12px;
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 400;
+  border: 2px solid #cbd2d9;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.add-comment-btn {
+  background-color: #0284c7;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 8px 16px 8px 16px;
+  height: 45px;
+  width: 175px;
+}
+
+.comments-count-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.comments-count {
+  background-color: #0284c7;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 3px;
+  padding: 5px 10px 5px 10px;
+  margin-right: 6px;
+}
+.comments-name {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+}
+.comments-container {
+  padding-left: 0;
+  margin: 0;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .comments-section-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .image-container {
+    order: 2;
+  }
+  .form-section-container {
+    order: 1;
+  }
+
+  .comments-image {
+    height: 250px;
+    width: 350px;
+    margin-right: 20px;
+  }
+}

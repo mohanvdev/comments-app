@@ -1,0 +1,120 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+
+.user-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 2px solid #cbd2d9;
+  padding: 5px 10px;
+  box-sizing: border-box;
+}
+
+.user-details-container {
+  display: flex;
+  align-items: center;
+}
+
+.initial {
+  color: #ffffff;
+  font-size: 22px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  border-radius: 50%;
+  padding: 10px 15px;
+  margin-right: 10px;
+}
+
+.user-name {
+  color: #334155;
+  font-size: 20px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  margin-right: 20px;
+}
+
+.commented-time {
+  color: #94a3b8;
+  font-size: 14px;
+  font-family: 'Roboto';
+  font-weight: 600;
+}
+
+.user-comment {
+  color: #64748b;
+  font-size: 16px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  margin-top: 8px;
+  margin-left: 60px;
+}
+
+.like-delete-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.like-button {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+
+.like-icon {
+  height: 17px;
+  width: 17px;
+}
+
+.liked {
+  color: #7e858e;
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+.liked-text {
+  color: #0284c7;
+}
+
+.delete-button {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.delete-icon {
+  height: 17px;
+  width: 17px;
+}
